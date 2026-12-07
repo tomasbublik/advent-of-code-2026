@@ -57,8 +57,13 @@ the empty input prints a setup message.
 ```
 
 In IntelliJ IDEA, you can also run `main` directly from `Day01.kt`.
-For subsequent days, copy `Day01.kt` to `Day02.kt`, update the input names,
-and run the new `main` from the IDE. The project also includes the template's
+For subsequent days, run `./create_day.sh`. It copies the highest existing
+`src/DayNN.kt` to the next day, updates day references in the code and comments,
+and creates empty `DayNN.txt` and `DayNN_test.txt` input files. For example,
+after `Day03.kt` it creates the three files for Day 04; the next run creates
+Day 05. Existing files are never overwritten. The copied solution logic and
+expected answers are preserved, so adapt them to the new puzzle.
+Run the new `main` from the IDE. The project also includes the template's
 **Advent of Code** file template for IntelliJ IDEA.
 
 ## Publish a solution
